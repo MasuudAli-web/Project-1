@@ -15,7 +15,7 @@ class VotingApp(QMainWindow):
         self.ui.ResultsButton.clicked.connect(self.show_results)
 
     def submit_vote(self) -> None:
-        """This for the Submit button display the result and also wiping past data."""
+        """This for the submit button display the result and also wiping past data."""
         voter_id = self.ui.idInput.text()
         if self.ui.janeButton.isChecked():
             candidate = "Jane"

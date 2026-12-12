@@ -14,7 +14,7 @@ class VotingLogic:
         self.load_votes()
 
     def load_votes(self) -> None:
-        """ This reads the saved votes from the CSV file and update the vote counts."""
+        """ This reads the  saved votes from the CSV file and update the vote counts."""
         if not os.path.exists(self.filename):
             return
         try:
